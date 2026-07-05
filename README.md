@@ -4,8 +4,6 @@
 
 A full-screen audio visualizer built with the Web Audio API and Canvas. No libraries, no dependencies — pure browser technology. Four visual modes, beat detection, particle effects, and colors that react to your music in real time.
 
-![Visualizer Screenshot](screenshot.png)
-
 ---
 
 ## ✨ Features
